@@ -1,6 +1,6 @@
 {
-  "version": "2026-10-22.5",
-  "date": "2026-10-22",
+  "version": "2026-10-31.1",
+  "date": "2026-10-31",
   "repository": "https://github.com/wblxr408/skill-bookshelf",
   "skills": {
     "-21risk-automation": {
@@ -2548,6 +2548,1066 @@
         "补充 Windows / WSL 校验运行说明；原审计流程、报告 schema 和两个验证器保持上游实现。"
       ],
       "licenseNote": "MIT · Copyright (c) 2025-2026 Cloudflare, Inc.；完整许可随包保留。"
+    },
+    "citation-management": {
+      "title": "citation-management",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $citation-management 处理对应研究任务。",
+      "sourcePath": "local-skills/citation-management",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/citation-management"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "datalad": {
+      "title": "datalad",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $datalad 处理对应研究任务。",
+      "sourcePath": "local-skills/datalad",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/datalad"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "experimental-design": {
+      "title": "experimental-design",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $experimental-design 处理对应研究任务。",
+      "sourcePath": "local-skills/experimental-design",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/experimental-design"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "exploratory-data-analysis": {
+      "title": "exploratory-data-analysis",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $exploratory-data-analysis 处理对应研究任务。",
+      "sourcePath": "local-skills/exploratory-data-analysis",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/exploratory-data-analysis"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "literature-review": {
+      "title": "literature-review",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $literature-review 处理对应研究任务。",
+      "sourcePath": "local-skills/literature-review",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/literature-review"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "markdown-mermaid-writing": {
+      "title": "markdown-mermaid-writing",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $markdown-mermaid-writing 处理对应研究任务。",
+      "sourcePath": "local-skills/markdown-mermaid-writing",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/markdown-mermaid-writing"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "open-notebook": {
+      "title": "open-notebook",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $open-notebook 处理对应研究任务。",
+      "sourcePath": "local-skills/open-notebook",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/open-notebook"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "paper-lookup": {
+      "title": "paper-lookup",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $paper-lookup 处理对应研究任务。",
+      "sourcePath": "local-skills/paper-lookup",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/paper-lookup"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "peer-review": {
+      "title": "peer-review",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $peer-review 处理对应研究任务。",
+      "sourcePath": "local-skills/peer-review",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/peer-review"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "pyzotero": {
+      "title": "pyzotero",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $pyzotero 处理对应研究任务。",
+      "sourcePath": "local-skills/pyzotero",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/pyzotero"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "research-lookup": {
+      "title": "research-lookup",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $research-lookup 处理对应研究任务。",
+      "sourcePath": "local-skills/research-lookup",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/research-lookup"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "scholar-evaluation": {
+      "title": "scholar-evaluation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $scholar-evaluation 处理对应研究任务。",
+      "sourcePath": "local-skills/scholar-evaluation",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/scholar-evaluation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "scientific-schematics": {
+      "title": "scientific-schematics",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $scientific-schematics 处理对应研究任务。",
+      "sourcePath": "local-skills/scientific-schematics",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/scientific-schematics"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "scientific-slides": {
+      "title": "scientific-slides",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $scientific-slides 处理对应研究任务。",
+      "sourcePath": "local-skills/scientific-slides",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/scientific-slides"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "scientific-visualization": {
+      "title": "scientific-visualization",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $scientific-visualization 处理对应研究任务。",
+      "sourcePath": "local-skills/scientific-visualization",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/scientific-visualization"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "scientific-writing": {
+      "title": "scientific-writing",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $scientific-writing 处理对应研究任务。",
+      "sourcePath": "local-skills/scientific-writing",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/scientific-writing"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "statistical-analysis": {
+      "title": "statistical-analysis",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $statistical-analysis 处理对应研究任务。",
+      "sourcePath": "local-skills/statistical-analysis",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/statistical-analysis"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "statistical-power": {
+      "title": "statistical-power",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $statistical-power 处理对应研究任务。",
+      "sourcePath": "local-skills/statistical-power",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/statistical-power"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "venue-templates": {
+      "title": "venue-templates",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $venue-templates 处理对应研究任务。",
+      "sourcePath": "local-skills/venue-templates",
+      "sources": [
+        {
+          "name": "K-Dense-AI/scientific-agent-skills",
+          "url": "https://github.com/K-Dense-AI/scientific-agent-skills/tree/5f2bc0341354fd5590aef76a533ada1e1e5b4e62/skills/venue-templates"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "algorithm-design": {
+      "title": "algorithm-design",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $algorithm-design 处理对应研究任务。",
+      "sourcePath": "local-skills/algorithm-design",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/algorithm-design"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "atomic-decomposition": {
+      "title": "atomic-decomposition",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $atomic-decomposition 处理对应研究任务。",
+      "sourcePath": "local-skills/atomic-decomposition",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/atomic-decomposition"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "backward-traceability": {
+      "title": "backward-traceability",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $backward-traceability 处理对应研究任务。",
+      "sourcePath": "local-skills/backward-traceability",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/backward-traceability"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "code-debugging": {
+      "title": "code-debugging",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $code-debugging 处理对应研究任务。",
+      "sourcePath": "local-skills/code-debugging",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/code-debugging"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "data-analysis": {
+      "title": "data-analysis",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $data-analysis 处理对应研究任务。",
+      "sourcePath": "local-skills/data-analysis",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/data-analysis"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "excalidraw-skill": {
+      "title": "excalidraw-skill",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $excalidraw-skill 处理对应研究任务。",
+      "sourcePath": "local-skills/excalidraw-skill",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/excalidraw-skill"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "experiment-code": {
+      "title": "experiment-code",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $experiment-code 处理对应研究任务。",
+      "sourcePath": "local-skills/experiment-code",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/experiment-code"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "experiment-design": {
+      "title": "experiment-design",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $experiment-design 处理对应研究任务。",
+      "sourcePath": "local-skills/experiment-design",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/experiment-design"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "figure-generation": {
+      "title": "figure-generation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $figure-generation 处理对应研究任务。",
+      "sourcePath": "local-skills/figure-generation",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/figure-generation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "github-research": {
+      "title": "github-research",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $github-research 处理对应研究任务。",
+      "sourcePath": "local-skills/github-research",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/github-research"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "idea-generation": {
+      "title": "idea-generation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $idea-generation 处理对应研究任务。",
+      "sourcePath": "local-skills/idea-generation",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/idea-generation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "latex-formatting": {
+      "title": "latex-formatting",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $latex-formatting 处理对应研究任务。",
+      "sourcePath": "local-skills/latex-formatting",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/latex-formatting"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "literature-search": {
+      "title": "literature-search",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $literature-search 处理对应研究任务。",
+      "sourcePath": "local-skills/literature-search",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/literature-search"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "math-reasoning": {
+      "title": "math-reasoning",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $math-reasoning 处理对应研究任务。",
+      "sourcePath": "local-skills/math-reasoning",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/math-reasoning"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "novelty-assessment": {
+      "title": "novelty-assessment",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $novelty-assessment 处理对应研究任务。",
+      "sourcePath": "local-skills/novelty-assessment",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/novelty-assessment"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "paper-assembly": {
+      "title": "paper-assembly",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $paper-assembly 处理对应研究任务。",
+      "sourcePath": "local-skills/paper-assembly",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/paper-assembly"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "paper-compilation": {
+      "title": "paper-compilation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $paper-compilation 处理对应研究任务。",
+      "sourcePath": "local-skills/paper-compilation",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/paper-compilation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "paper-revision": {
+      "title": "paper-revision",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $paper-revision 处理对应研究任务。",
+      "sourcePath": "local-skills/paper-revision",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/paper-revision"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "paper-to-code": {
+      "title": "paper-to-code",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $paper-to-code 处理对应研究任务。",
+      "sourcePath": "local-skills/paper-to-code",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/paper-to-code"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "paper-writing-section": {
+      "title": "paper-writing-section",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $paper-writing-section 处理对应研究任务。",
+      "sourcePath": "local-skills/paper-writing-section",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/paper-writing-section"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "rebuttal-writing": {
+      "title": "rebuttal-writing",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $rebuttal-writing 处理对应研究任务。",
+      "sourcePath": "local-skills/rebuttal-writing",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/rebuttal-writing"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "related-work-writing": {
+      "title": "related-work-writing",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $related-work-writing 处理对应研究任务。",
+      "sourcePath": "local-skills/related-work-writing",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/related-work-writing"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "research-planning": {
+      "title": "research-planning",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $research-planning 处理对应研究任务。",
+      "sourcePath": "local-skills/research-planning",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/research-planning"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "self-review": {
+      "title": "self-review",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $self-review 处理对应研究任务。",
+      "sourcePath": "local-skills/self-review",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/self-review"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "slide-generation": {
+      "title": "slide-generation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $slide-generation 处理对应研究任务。",
+      "sourcePath": "local-skills/slide-generation",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/slide-generation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "survey-generation": {
+      "title": "survey-generation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $survey-generation 处理对应研究任务。",
+      "sourcePath": "local-skills/survey-generation",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/survey-generation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "symbolic-equation": {
+      "title": "symbolic-equation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $symbolic-equation 处理对应研究任务。",
+      "sourcePath": "local-skills/symbolic-equation",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/symbolic-equation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "table-generation": {
+      "title": "table-generation",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $table-generation 处理对应研究任务。",
+      "sourcePath": "local-skills/table-generation",
+      "sources": [
+        {
+          "name": "lingzhi227/agent-research-skills",
+          "url": "https://github.com/lingzhi227/agent-research-skills/tree/9e6c085d65e313e475e921fdfe795ac11eb7589e/skills/table-generation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-academic-search": {
+      "title": "nature-academic-search",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-academic-search 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-academic-search",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-academic-search"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-citation": {
+      "title": "nature-citation",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-citation 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-citation",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-citation"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-data": {
+      "title": "nature-data",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-data 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-data",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-data"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-downloader": {
+      "title": "nature-downloader",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-downloader 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-downloader",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-downloader"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-experiment-log": {
+      "title": "nature-experiment-log",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-experiment-log 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-experiment-log",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-experiment-log"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-figure": {
+      "title": "nature-figure",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-figure 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-figure",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-figure"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-literature-pipeline": {
+      "title": "nature-literature-pipeline",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-literature-pipeline 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-literature-pipeline",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-literature-pipeline"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-paper-card": {
+      "title": "nature-paper-card",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-paper-card 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-paper-card",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-paper-card"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-paper-trans": {
+      "title": "nature-paper-trans",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-paper-trans 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-paper-trans",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-paper-trans"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-paper-xray": {
+      "title": "nature-paper-xray",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-paper-xray 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-paper-xray",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-paper-xray"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-paper2ppt": {
+      "title": "nature-paper2ppt",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-paper2ppt 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-paper2ppt",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-paper2ppt"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-paper2word": {
+      "title": "nature-paper2word",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-paper2word 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-paper2word",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-paper2word"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-polishing": {
+      "title": "nature-polishing",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-polishing 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-polishing",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-polishing"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "researchwrite": {
+      "title": "researchwrite",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $researchwrite 处理对应研究任务。",
+      "sourcePath": "local-skills/researchwrite",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-proposal-writer"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-reader": {
+      "title": "nature-reader",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-reader 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-reader",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-reader"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-ref-verifier": {
+      "title": "nature-ref-verifier",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-ref-verifier 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-ref-verifier",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-ref-verifier"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-response": {
+      "title": "nature-response",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-response 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-response",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-response"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-reviewer": {
+      "title": "nature-reviewer",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-reviewer 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-reviewer",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-reviewer"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-shared": {
+      "title": "nature-shared",
+      "dependencies": [],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-shared 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-shared",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-shared"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-statistics": {
+      "title": "nature-statistics",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-statistics 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-statistics",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-statistics"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "nature-writing": {
+      "title": "nature-writing",
+      "dependencies": [
+        "nature-shared"
+      ],
+      "runtime": "按各技能说明配置所需依赖或外部服务。",
+      "example": "使用 $nature-writing 处理对应研究任务。",
+      "sourcePath": "local-skills/nature-writing",
+      "sources": [
+        {
+          "name": "Yuan1z0825/nature-skills",
+          "url": "https://github.com/Yuan1z0825/nature-skills/tree/4a04b953c13c57adc51e202ce296597f00d29d67/skills/nature-writing"
+        }
+      ],
+      "changes": [],
+      "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
     }
   }
 }
