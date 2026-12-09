@@ -1,6 +1,6 @@
 {
-  "version": "2026-10-31.1",
-  "date": "2026-10-31",
+  "version": "2026-12-09.1",
+  "date": "2026-12-09",
   "repository": "https://github.com/wblxr408/skill-bookshelf",
   "skills": {
     "-21risk-automation": {
@@ -3608,6 +3608,24 @@
       ],
       "changes": [],
       "licenseNote": "保留原项目许可及署名；使用范围以原项目为准。"
+    },
+    "windows-disk-deep-clean": {
+      "title": "Windows 系统盘深度清查与分梯队瘦身",
+      "dependencies": [],
+      "runtime": "Windows 10/11 + Windows PowerShell 5.1+（审计阶段仅需普通权限；系统级卸载与 VHDX 压缩由生成的管理员脚本经 UAC 执行）。",
+      "example": "用 $windows-disk-deep-clean 对我的 C 盘做一次只读深度大清查，按四级风险和红线保护输出完整瘦身报告，我确认后再执行清理。",
+      "sourcePath": "local-skills/windows-disk-deep-clean",
+      "sources": [
+        {
+          "name": "王博 / wblxr408",
+          "url": "https://github.com/wblxr408/skill-bookshelf"
+        }
+      ],
+      "changes": [
+        "沉淀两阶段先只读审计出固定 7 章四级风险报告，用户授权后分梯队执行并交付管理员脚本与红线复验的完整闭环。",
+        "随包提供 Win32 FindFirstFileExW 高速全盘扫描、SHA-256 精确去重、软件真实使用频次采集脚本与 PowerShell 5.1 语法防坑铁律。"
+      ],
+      "licenseNote": "MIT（王博 / wblxr408 个人原创工作流技能）"
     }
   }
 }

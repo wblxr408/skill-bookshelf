@@ -1,0 +1,30 @@
+{
+  "name": "windows-disk-deep-clean",
+  "title": "Windows 系统盘深度清查与分梯队瘦身",
+  "author": "王博 / wblxr408",
+  "origin": "own",
+  "sources": [
+    {
+      "name": "王博 / wblxr408",
+      "url": "https://github.com/wblxr408/skill-bookshelf"
+    }
+  ],
+  "aliases": [],
+  "installedCopies": 3,
+  "variants": [
+    {
+      "name": "windows-disk-deep-clean",
+      "label": "共享 Skill 目录",
+      "sourcePath": "local-skills/windows-disk-deep-clean",
+      "copies": 3,
+      "hosts": [
+        "Claude Code 目录",
+        "Codex 目录",
+        "共享 Skill 目录"
+      ],
+      "fileCount": 9
+    }
+  ],
+  "redistribution": "packaged",
+  "sourcePath": "local-skills/windows-disk-deep-clean"
+}

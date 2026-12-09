@@ -48,6 +48,7 @@
 | [visual-style-router](skills/visual-style-router/) | 为图像和视觉表达任务选择合适的呈现风格。 |
 | [context-bridge](skills/context-bridge/) | 为长任务建立可追溯检查点，并支持在新对话中继续工作。 |
 | [scientific-data-visualization](skills/scientific-data-visualization/) | 科学数据可视化。 |
+| [windows-disk-deep-clean](local-skills/windows-disk-deep-clean/) | Windows 系统盘只读深度清查、四级风险报告与分梯队授权瘦身（内置 Win32 扫描脚本与 PowerShell 5.1 防坑铁律）。 |
 
 ## 目录
 
@@ -123,3 +124,7 @@
 ## 2026-10-22 · Cloudflare security-audit
 
 新增第三方源码安全审计技能，作者 Cloudflare, Inc.，保留 MIT 许可。完整领域指南、报告 schema 和零依赖验证器可下载，另附 Windows / WSL 校验运行说明。
+
+## 2026-12-09 · windows-disk-deep-clean
+
+新增个人自建技能 [windows-disk-deep-clean](local-skills/windows-disk-deep-clean/)，作者王博 / wblxr408（MIT）。固化 Windows 系统盘“先只读全盘清查输出固定 7 章四级风险报告 → 用户逐项授权 → 分梯队执行 + 管理员脚本 + 红线复验”闭环，随包提供 Win32 `FindFirstFileExW` 高速全盘扫描、SHA-256 精确去重、软件/真实使用频次采集脚本与 PowerShell 5.1 语法防坑铁律。
