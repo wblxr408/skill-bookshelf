@@ -1,0 +1,4 @@
+interface:
+  display_name: "统一视频制作"
+  short_description: "从可拍脚本和带声粗剪到转场、逐字动效与成片验收"
+  default_prompt: "使用 $video-production 完成这支视频，先按素材与实际声音定节奏，再打磨转场和重点文字。"

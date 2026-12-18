@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-09.1",
-  "date": "2026-12-09",
+  "version": "2026-12-18.1",
+  "date": "2026-12-18",
   "repository": "https://github.com/wblxr408/skill-bookshelf",
   "skills": {
     "-21risk-automation": {
@@ -3626,6 +3626,32 @@
         "随包提供 Win32 FindFirstFileExW 高速全盘扫描、SHA-256 精确去重、软件真实使用频次采集脚本与 PowerShell 5.1 语法防坑铁律。"
       ],
       "licenseNote": "MIT（王博 / wblxr408 个人原创工作流技能）"
+    },
+    "video-production": {
+      "title": "视频制作与专业运镜",
+      "dependencies": [],
+      "runtime": "分镜与手法查阅无需渲染依赖。JavaScript 预设使用 ES 模块。视频验收需要 Python 3、FFmpeg 和 FFprobe。具体渲染器按工程选择。",
+      "example": "用 $video-production 为城市片设计一段连续俯冲，先让全城轮廓同框，再贴水追船。用船尾波纹匹配车流，最后让灯光聚成片名。",
+      "sourcePath": "local-skills/video-production",
+      "sources": [
+        {
+          "name": "王博 / wblxr408 · 工作流整理与集成",
+          "url": "https://github.com/wblxr408/skill-bookshelf"
+        },
+        {
+          "name": "Originkit · 组件预览索引",
+          "url": "https://www.originkit.dev/"
+        },
+        {
+          "name": "Patrick / feitangyuan · onetake 适配参考",
+          "url": "https://github.com/wblxr408/skill-bookshelf/tree/main/local-skills/onetake"
+        }
+      ],
+      "changes": [
+        "剪辑、运镜与成片验收沿用同一时间轴。收录 20 种可按时间取样的三维运镜、15 组剪辑手法，以及粒子重组、三联画和时间切片预设。",
+        "分发版本使用通用路径，第三方组件按公开预览索引查找。"
+      ],
+      "licenseNote": "保留各来源署名与使用条件。外部引擎、组件和媒体按各自许可使用。"
     }
   }
 }

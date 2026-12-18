@@ -1,0 +1,36 @@
+{
+  "name": "video-production",
+  "title": "视频制作与专业运镜",
+  "author": "王博 / wblxr408（整理与集成），第三方来源见各条目",
+  "origin": "adapted",
+  "sources": [
+    {
+      "name": "王博 / wblxr408 · 工作流整理与集成",
+      "url": "https://github.com/wblxr408/skill-bookshelf"
+    },
+    {
+      "name": "Originkit · 组件预览索引",
+      "url": "https://www.originkit.dev/"
+    },
+    {
+      "name": "Patrick / feitangyuan · onetake 适配参考",
+      "url": "https://github.com/wblxr408/skill-bookshelf/tree/main/local-skills/onetake"
+    }
+  ],
+  "aliases": [],
+  "installedCopies": 1,
+  "variants": [
+    {
+      "name": "video-production",
+      "label": "共享 Skill 目录",
+      "sourcePath": "local-skills/video-production",
+      "copies": 1,
+      "hosts": [
+        "共享 Skill 目录"
+      ],
+      "fileCount": 25
+    }
+  ],
+  "redistribution": "packaged",
+  "sourcePath": "local-skills/video-production"
+}

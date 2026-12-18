@@ -128,3 +128,9 @@
 ## 2026-12-09 · windows-disk-deep-clean
 
 新增个人自建技能 [windows-disk-deep-clean](local-skills/windows-disk-deep-clean/)，作者王博 / wblxr408（MIT）。固化 Windows 系统盘“先只读全盘清查输出固定 7 章四级风险报告 → 用户逐项授权 → 分梯队执行 + 管理员脚本 + 红线复验”闭环，随包提供 Win32 `FindFirstFileExW` 高速全盘扫描、SHA-256 精确去重、软件/真实使用频次采集脚本与 PowerShell 5.1 语法防坑铁律。
+
+## 2026-12-18 · video-production
+
+新增[视频制作与专业运镜](local-skills/video-production/)。剪辑、运镜与成片验收沿用同一时间轴。收录 20 种可按时间取样的三维运镜、15 组剪辑手法，以及粒子重组、三联画和时间切片预设。
+
+[运镜指南](local-skills/video-production/references/camera-moves.md) · [剪辑手法](local-skills/video-production/references/spectacle.md) · [安装与示例](local-skills/video-production/BOOKSHELF.md)
